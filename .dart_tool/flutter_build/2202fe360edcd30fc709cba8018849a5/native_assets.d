@@ -1,0 +1,1 @@
+ D:\\LapTrinhDiDong\\Flutter\\lab1_iamrich\\.dart_tool\\flutter_build\\2202fe360edcd30fc709cba8018849a5\\native_assets.yaml: 
